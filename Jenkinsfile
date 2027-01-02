@@ -39,7 +39,7 @@ pipeline {
                 sh '''
                     npm install serve
                     node_modules/.bin/serve -s build & sleep 10
-                    npx playwright test --report
+                    npx playwright test --reporter=html
                 '''
             }
 
